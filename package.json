@@ -38,5 +38,9 @@
       "last 1 safari version"
     ]
   },
-  "description": "Docusaurus example project"
+  "description": "Docusaurus example project",
+  "resolutions": {
+    "minimatch": "3.1.5",
+    "serialize-javascript": "7.1.0"
+  }
 }
